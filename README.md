@@ -87,12 +87,12 @@ Atualmente venho desenvolvendo e participando de projetos envolvendo **aplicaç�
 
 <p align="center">
   <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jonas-DevOps&theme=tokyonight"
+    src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg"
     width="49%"
     alt="Repositórios por linguagem"
   />
   <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=jonas-DevOps&theme=tokyonight"
+    src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg"
     width="49%"
     alt="Commits por linguagem"
   />
